@@ -11,3 +11,9 @@ This release fixes the test failure shown on the CRAN check results page
 ## R CMD check results
 
 0 errors | 0 warnings | 0 notes
+
+Checked on win-builder (R-devel) and the macOS builder: Status OK on both.
+
+The URL check may report 403 (Forbidden) for https://genius.com/Eminem-lose-yourself-lyrics
+(README.md) and https://wordnet.princeton.edu (vignette). Both URLs are valid;
+the sites block automated requests.
