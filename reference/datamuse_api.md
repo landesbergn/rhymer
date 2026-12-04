@@ -44,7 +44,7 @@ datamuse_api("/words?rel_rhy=test")
 #> 
 #> $response
 #> Response [https://api.datamuse.com/words?rel_rhy=test&max=10]
-#>   Date: 2026-12-01 12:21
+#>   Date: 2026-12-04 05:08
 #>   Status: 200
 #>   Content-Type: application/json
 #>   Size: 498 B
@@ -72,7 +72,7 @@ datamuse_api("/words?ml=test")
 #> 
 #> $response
 #> Response [https://api.datamuse.com/words?ml=test&max=10]
-#>   Date: 2026-12-01 12:21
+#>   Date: 2026-12-04 05:08
 #>   Status: 200
 #>   Content-Type: application/json
 #>   Size: 567 B
