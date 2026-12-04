@@ -33,6 +33,7 @@ for each word, and an associated score. Different functions will return
 slightly different additional columns if returning a dataframe.
 
 ``` r
+
 library(rhymer)
 ```
 
@@ -47,6 +48,7 @@ At it’s simplest, you can pass in a word and
 will return a dataframe of rhyming words. For example:
 
 ``` r
+
 get_rhyme("test")
 ```
 
@@ -68,6 +70,7 @@ the rhyme.
 You can specify the number of syllables returned using `num_syl`:
 
 ``` r
+
 get_rhyme("test", num_syl = 2)
 ```
 
@@ -86,6 +89,7 @@ get_rhyme("test", num_syl = 2)
 You can specify the type of data returned using `return_type`:
 
 ``` r
+
 # "df" returns a single dataframe (which is the default behavior).
 get_rhyme("test", return_type = "df")
 ```
@@ -103,6 +107,7 @@ get_rhyme("test", return_type = "df")
     ## 10     arrest 20052            2
 
 ``` r
+
 # "word" returns the type rhyme in the form of a single word vector.
 get_rhyme("test", return_type = "word")
 ```
@@ -110,6 +115,7 @@ get_rhyme("test", return_type = "word")
     ## [1] "manifest"
 
 ``` r
+
 # "random_word" or "rand" returns a single, random word.
 get_rhyme("test", return_type = "random_word")
 ```
@@ -117,6 +123,7 @@ get_rhyme("test", return_type = "random_word")
     ## [1] "acquiesced"
 
 ``` r
+
 # "vector" returns a vector of words.
 get_rhyme("test", return_type = "vector")
 ```
@@ -128,6 +135,7 @@ You can also specify the number of words returned (defaults to 10 so as
 to not kill the API) using `limit`:
 
 ``` r
+
 get_rhyme("test", limit = 5)
 ```
 
@@ -149,20 +157,21 @@ to return (`return_type`). It also returns additional information about
 the part of speech returned.
 
 ``` r
+
 get_means_like("test")
 ```
 
-    ##            word    score                             tags
-    ## 1       try out 40037136 syn, v, results_type:primary_rel
-    ## 2       examine 40036789                           syn, n
-    ## 3         trial 40035285                           syn, n
-    ## 4  experimental 40035026                           syn, n
-    ## 5   examination 40034614                           syn, n
-    ## 6         prove 40030884                           syn, n
-    ## 7         assay 40030642                           syn, n
-    ## 8           try 40028229                           syn, n
-    ## 9          quiz 40027442                      syn, n, ant
-    ## 10        essay 40014959                           syn, n
+    ##              word score                             tags
+    ## 1           assay 51426 syn, n, results_type:primary_rel
+    ## 2           check 51426                           syn, n
+    ## 3       empirical 51426                           syn, n
+    ## 4           essay 51426                           syn, n
+    ## 5            exam 51426                      syn, n, ant
+    ## 6     examination 51426                           syn, n
+    ## 7         examine 51426                           syn, n
+    ## 8    experimental 51426                           syn, n
+    ## 9     mental test 51426                           syn, n
+    ## 10 mental testing 51426                           syn, n
 
 ### `get_sounds_like()`
 
@@ -176,6 +185,7 @@ return (`return_type`), and for the number of syllables to limit to
 (`num_syl`).
 
 ``` r
+
 get_sounds_like("test", num_syl = 2)
 ```
 
@@ -199,6 +209,7 @@ for limiting the number of results (`limit`) and for what data structure
 to return (`return_type`).
 
 ``` r
+
 get_spelled_like("test")
 ```
 

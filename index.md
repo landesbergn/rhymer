@@ -16,6 +16,7 @@ spelling, or sound.
 ## Installation
 
 ``` r
+
 install.packages("rhymer")
 
 # Or the the development version from GitHub:
@@ -28,6 +29,7 @@ devtools::install_github("landesbergn/rhymer")
 They say nothing rhymes with *orange*…
 
 ``` r
+
 get_rhyme("orange", return_type = "word")
 #> [1] "door hinge"
 ```
@@ -36,6 +38,7 @@ Feeling down? How about this cloud of words with similar meaning to
 *happy*:
 
 ``` r
+
 word_data <- get_means_like("happy", return_type = "df")
 wordcloud::wordcloud(words = word_data$word, 
                      freq = word_data$score, 
@@ -54,6 +57,7 @@ Yourself’](https://genius.com/Eminem-lose-yourself-lyrics), but could it
 be better with `rhymer`?
 
 ``` r
+
 glue::glue("
   His palms are sweaty
   Knees weak arms are {get_rhyme('sweaty', return_type = 'word', num_syl = 2)}

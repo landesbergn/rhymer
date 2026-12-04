@@ -44,7 +44,7 @@ datamuse_api("/words?rel_rhy=test")
 #> 
 #> $response
 #> Response [https://api.datamuse.com/words?rel_rhy=test&max=10]
-#>   Date: 2025-11-30 06:54
+#>   Date: 2026-12-01 12:21
 #>   Status: 200
 #>   Content-Type: application/json
 #>   Size: 498 B
@@ -55,27 +55,27 @@ datamuse_api("/words?rel_rhy=test")
 
 datamuse_api("/words?ml=test")
 #> $content
-#>            word    score                             tags
-#> 1       try out 40037136 syn, v, results_type:primary_rel
-#> 2       examine 40036789                           syn, n
-#> 3         trial 40035285                           syn, n
-#> 4  experimental 40035026                           syn, n
-#> 5   examination 40034614                           syn, n
-#> 6         prove 40030884                           syn, n
-#> 7         assay 40030642                           syn, n
-#> 8           try 40028229                           syn, n
-#> 9          quiz 40027442                      syn, n, ant
-#> 10        essay 40014959                           syn, n
+#>              word score                             tags
+#> 1           assay 51426 syn, n, results_type:primary_rel
+#> 2           check 51426                           syn, n
+#> 3       empirical 51426                           syn, n
+#> 4           essay 51426                           syn, n
+#> 5            exam 51426                      syn, n, ant
+#> 6     examination 51426                           syn, n
+#> 7         examine 51426                           syn, n
+#> 8    experimental 51426                           syn, n
+#> 9     mental test 51426                           syn, n
+#> 10 mental testing 51426                           syn, n
 #> 
 #> $path
 #> [1] "/words?ml=test&max=10"
 #> 
 #> $response
 #> Response [https://api.datamuse.com/words?ml=test&max=10]
-#>   Date: 2025-11-30 06:54
+#>   Date: 2026-12-01 12:21
 #>   Status: 200
 #>   Content-Type: application/json
-#>   Size: 578 B
+#>   Size: 567 B
 #> 
 #> 
 #> attr(,"class")

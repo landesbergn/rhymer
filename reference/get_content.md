@@ -46,25 +46,25 @@ get_content("/words?rel_rhy=test", limit = 5)
 #> 5       jest 26039            1
 
 get_content("/words?ml=test", limit = 20)
-#>              word    score                             tags
-#> 1         try out 40037136 syn, v, results_type:primary_rel
-#> 2         examine 40036789                           syn, n
-#> 3           trial 40035285                           syn, n
-#> 4    experimental 40035026                           syn, n
-#> 5     examination 40034614                           syn, n
-#> 6           prove 40030884                           syn, n
-#> 7           assay 40030642                           syn, n
-#> 8             try 40028229                           syn, n
-#> 9            quiz 40027442                      syn, n, ant
-#> 10          essay 40014959                           syn, n
-#> 11         tryout 40010527                           syn, n
-#> 12      empirical 40007549                           syn, n
-#> 13           exam 40003631                      syn, n, ant
-#> 14            run 39999209                           syn, n
-#> 15          model 39972528                           syn, n
-#> 16         screen 39948440                           syn, n
-#> 17          pilot 39905235                           syn, n
-#> 18          check 39882132                           syn, n
-#> 19    mental test 30039156                           syn, n
-#> 20 mental testing 30039156                           syn, n
+#>                 word score                             tags
+#> 1              assay 51426 syn, n, results_type:primary_rel
+#> 2              check 51426                           syn, n
+#> 3          empirical 51426                           syn, n
+#> 4              essay 51426                           syn, n
+#> 5               exam 51426                      syn, n, ant
+#> 6        examination 51426                           syn, n
+#> 7            examine 51426                           syn, n
+#> 8       experimental 51426                           syn, n
+#> 9        mental test 51426                           syn, n
+#> 10    mental testing 51426                           syn, n
+#> 11             model 51426                           syn, n
+#> 12             pilot 51426                           syn, n
+#> 13             prove 51426                           syn, n
+#> 14 psychometric test 51426                           syn, n
+#> 15              quiz 51426                      syn, n, ant
+#> 16               run 51426                           syn, n
+#> 17            screen 51426                           syn, n
+#> 18             trial 51426                           syn, n
+#> 19               try 51426                           syn, n
+#> 20           try out 51426                           syn, v
 ```
