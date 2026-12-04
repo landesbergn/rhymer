@@ -103,3 +103,11 @@ test_that("return_content returns correct type", {
 })
 
 
+
+test_that("datamuse_api gives an informative error when the API is unreachable", {
+  local_mocked_bindings(
+    GET = function(...) stop("Could not resolve host", call. = FALSE),
+    .package = "httr"
+  )
+  expect_error(datamuse_api("/words?rel_rhy=test"), "Could not reach the Datamuse API")
+})
