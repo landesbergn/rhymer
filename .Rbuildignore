@@ -19,3 +19,5 @@
 ^doc$
 ^Meta$
 ^pkgdown$
+^\.git$
+^\.claude$

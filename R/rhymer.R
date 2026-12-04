@@ -22,7 +22,18 @@ datamuse_api <- function(path, limit = 10) {
 
   url <- httr::modify_url("https://api.datamuse.com", path = path)
 
-  resp <- httr::GET(url, ua)
+  resp <- tryCatch(
+    httr::GET(url, ua),
+    error = function(e) {
+      stop(
+        sprintf(
+          "Could not reach the Datamuse API (%s). Check your internet connection.",
+          conditionMessage(e)
+        ),
+        call. = FALSE
+      )
+    }
+  )
 
   if (httr::status_code(resp) != 200) {
     stop(

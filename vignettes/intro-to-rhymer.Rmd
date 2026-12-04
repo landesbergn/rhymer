@@ -9,6 +9,14 @@ vignette: >
   %\VignetteEncoding{UTF-8}
 ---
 
+```{r setup, include = FALSE}
+api_available <- tryCatch(
+  httr::status_code(httr::GET("https://api.datamuse.com/words?rel_rhy=test&max=1")) == 200,
+  error = function(e) FALSE
+)
+knitr::opts_chunk$set(eval = api_available)
+```
+
 Welcome to `rhymer`, an R package for getting rhyming and other related words through the Datamuse API. I highly recommend reading through the [Datamuse API website](https://www.datamuse.com/api/) before getting started.
 
 ## Main functions
