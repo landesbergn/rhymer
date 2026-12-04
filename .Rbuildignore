@@ -20,3 +20,4 @@
 ^Meta$
 ^pkgdown$
 ^\.git$
+^\.claude$
